@@ -137,9 +137,23 @@ Menu command used when the user right-clicks on a tutorial in the Didact Tutoria
 
 ## vscode.didact.register
 
-Command used to register a new Didact tutorial so that it appears in the Didact Tutorials view.
+Command used to register a new Didact tutorial so that it appears in the Didact Tutorials view. This command is invoked by VS Code Extension code to register tutorials they provide. 
 
+* Inputs: name of tutorial, path to the tutorial, and tutorial category
+* Example:
 
+```
+	// command ID: vscode.didact.register
+	const commandId = 'vscode.didact.register';
+
+	// then pass name, uri, and category
+	const tutorialName = 'My First Tutorial';
+	const tutorialPath = path.join(context.extensionPath, './path/to/tutorial.didact.md');
+	const tutorialUri = vscode.Uri.parse(`file://${tutorialPath}`);
+	const tutorialCategory = 'My Tutorials';
+
+	await vscode.commands.executeCommand(commandId, tutorialName, tutorialUri,tutorialCategory);
+```
 
 ## vscode.didact.view.refresh
 
