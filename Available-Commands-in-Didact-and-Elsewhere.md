@@ -15,33 +15,33 @@ Creates a folder/file structure in the user's workspace based on the structure d
 ### Default JSON
 
 ```
+"folders": [
+	{
+		"name": "root",
 		"folders": [
 			{
-				"name": "root",
+				"name": "resources",
 				"folders": [
 					{
-						"name": "resources",
-						"folders": [
-							{
-								"name": "text"
-							},
-							{
-								"name": "images"
-							}
-						]
+						"name": "text"
 					},
 					{
-						"name": "src",
-						"files": [
-							{
-								"name": "simple.groovy",
-								"content": "from('timer:groovy?period=1s')\n\t.routeId('groovy')\n\t.setBody()\n\t.simple('Hello Camel K from ${routeId}')\n\t.to('log:info?showAll=false')\n"
-							}
-						]
+						"name": "images"
+					}
+				]
+			},
+			{
+				"name": "src",
+				"files": [
+					{
+						"name": "simple.groovy",
+						"content": "from('timer:groovy?period=1s')\n\t.routeId('groovy')\n\t.setBody()\n\t.simple('Hello Camel K from ${routeId}')\n\t.to('log:info?showAll=false')\n"
 					}
 				]
 			}
 		]
+	}
+]
 ```
 
 ## vscode.didact.openTutorial
@@ -79,44 +79,68 @@ Sends text to a named terminal, which is then executed in the terminal. If the n
 * Inputs: name (string) and text (string) to send in the format `text=name$$command-to-execute`
 * Example: `didact://?commandId=vscode.didact.sendNamedTerminalAString&text=file-copy-term$$cd%20file-copy%20%26%26%20mvn%20exec:java&completion=Sent%20commands%20to%20terminal%20window.` (Changes to the directory called `file-copy` and executes `mvn exec:java`)
 
+Note: In order to send multiple commands spread out across multiple links in the same terminal window, ensure that the `name` passed is consistent.
+
 ## vscode.didact.requirementCheck
 
 Simple command-line check for system capabilities. Takes three parameters - the id of the HTML element to update with the results, the test command (such as `mvn --version`, and a string to search for in the resulting text, such as Apache Maven if the `mvn` command works successfully).
+
+* Inputs: text anchor name to update, command to execute, and expected text (partial matches are ok)
+* Example: `didact://?commandId=vscode.didact.requirementCheck&text=maven-requirements-status$$mvn%20--version$$Apache%20Maven&completion=Apache%20Maven%20is%20available%20on%20this%20system.` (in this case the command will look to update the `maven-requirements-status` text (formatted like ` *Status: unknown*{#maven-requirements-status}`) with success or failure after executing `mvn --version` and looking for the string `Apache Maven` in the text that comes back)
 
 ## vscode.didact.extensionRequirementCheck
 
 Simple check to see if the extension Id is installed in the user workspace. Takes two parameters: the id of the HTML element to update with the results and the extension Id to check for.
 
+* Inputs: text anchor name to update, and expected extension ID to be available in the VS Code environment
+* Example: `didact://?commandId=vscode.didact.extensionRequirementCheck&text=extension-requirement-status$$redhat.apache-camel-extension-pack&completion=Camel%20extension%20pack%20available. `
+
 ## vscode.didact.workspaceFolderExistsCheck
 
 Simple check to see if the workspace has at least one root folder. Takes one parameter: the id of the HTML element to update with the results.
 
+* Inputs: text anchor name to update
+* Example: `didact://?commandId=vscode.didact.workspaceFolderExistsCheck&text=workspace-folder-status&completion=A%20valid%20folder%20exists%20in%20the%20workspace.`
+
 ## vscode.didact.createWorkspaceFolder
 
 Creates a folder in the user's temp directory and adds it to the workspace as a makeshift root directory.
+
+* Inputs: None
+* Example: `didact://?commandId=vscode.didact.createWorkspaceFolder&completion=Created%20temporary%20folder%20in%20the%20workspace.`
 
 ## vscode.didact.reload
 
 Forces the Didact window to reload with the default Didact file specified in VS Code settings.
 
 * Inputs: None
-* Example: 
+* Example: `didact://?commandId=vscode.didact.reload&completion=Reloaded%20Didact%20window%20with%20default%20link%20specified%20in%20preferences.`
 
 ## vscode.didact.validateAllRequirements
 
 Gathers all requirements in the Didact file and invokes the requirement checks one at a time. Useful if you have a long list of requirements to check. 
 
+* Inputs: None (assumes that there are Requirements checks specified in the Didact file)
+* Example: `<a href='didact://?commandId=vscode.didact.validateAllRequirements' title='Validate all requirements!'><button>Validate all Requirements at Once!</button></a>` (creates a button that can be clicked to walk through all the requirements validations one at a time)
+
 ## vscode.didact.gatherAllRequirements
 
-Gathers a list of all requirements in the Didact file. 
+Gathers a list of all requirements in the Didact file. Used internally as part of the `vscode.didact.validateAllRequirements` execution.
 
 ## vscode.didact.gatherAllCommands
 
-Gathers a list of all commands used in the Didact file.
+Gathers a list of all commands used in the Didact file. Used for testing purposes only.
 
 ## vscode.didact.view.tutorial.open
 
+Menu command used when the user right-clicks on a tutorial in the Didact Tutorials view to `Start Didact Tutorial`.
+
 ## vscode.didact.register
+
+Command used to register a new Didact tutorial so that it appears in the Didact Tutorials view.
+
+
 
 ## vscode.didact.view.refresh
 
+Toolbar command used when the user clicks the `Refresh` button on the toolbar of the Didact Tutorials view.
