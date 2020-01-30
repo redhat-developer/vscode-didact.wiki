@@ -29,3 +29,5 @@ If you right-click on a tutorial (such as "Didact Demo"), you see a `Start Didac
 
 * [How do you use Didact?](https://github.com/redhat-developer/vscode-didact/wiki/How-to-use-Didact)
 * [How do you construct Didact links?](https://github.com/redhat-developer/vscode-didact/wiki/Constructing-Didact-Links)
+* [What Didact Commands are available?](https://github.com/redhat-developer/vscode-didact/wiki/Available-Commands-in-Didact-and-Elsewhere)
+* [How does Scaffolding work?](https://github.com/redhat-developer/vscode-didact/wiki/Didact-Scaffolding)
