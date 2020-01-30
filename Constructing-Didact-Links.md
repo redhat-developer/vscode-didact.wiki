@@ -6,7 +6,7 @@ Didact now has the ability to open Didact files themselves, which enables us to 
 * You supply `extension` links in the format `vscode://redhat.vscode-didact?extension=folder/file.didact.md`
 * You supply `workspace` links in the format `vscode://redhat.vscode-didact?workspace=folder/file.didact.md`
 
-Within a given Didact tutorial Markdown file, you can then mix and match link styles, opening other tutorials or launching commands with [Didact link formatting](https://github.com/bfitzpat/vscode-didact#link-formatting)
+Within a given Didact tutorial Markdown file, you can then mix and match link styles, opening other tutorials or launching commands with Didact link formatting.
 
 ## Didact Link formatting for calling Commands
 
