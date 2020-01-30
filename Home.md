@@ -39,6 +39,7 @@ If you right-click on a tutorial (such as "Didact Demo"), you see a `Start Didac
 # Table of Contents
 
 * [How do you use Didact?](https://github.com/redhat-developer/vscode-didact/wiki/How-to-use-Didact)
+* [How to write a simple Didact tutorial?](https://github.com/redhat-developer/vscode-didact/wiki/Writing-a-Didact-Tutorial)
 * [How do you construct Didact links?](https://github.com/redhat-developer/vscode-didact/wiki/Constructing-Didact-Links)
 * [What Didact Commands are available?](https://github.com/redhat-developer/vscode-didact/wiki/Available-Commands-in-Didact-and-Elsewhere)
 * [How does Scaffolding work?](https://github.com/redhat-developer/vscode-didact/wiki/Didact-Scaffolding)
