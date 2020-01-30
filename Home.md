@@ -12,6 +12,17 @@ It started as a “What if?” VS Code doesn’t have a great way to walk users 
 
 And it came together very quickly once we had some time to put it together!
 
+## Installing the extension
+
+The **vscode-didact** extension is available in the VS Code Extension Marketplace (https://marketplace.visualstudio.com/items?itemName=redhat.vscode-didact). 
+
+### Steps
+
+1. Open your VS Code Integrated Development Environment (IDE).
+2. In the VS Code Activity Bar, select Extensions. (Alternately, press Ctrl+Shift+X).
+3. In the search bar, type **Didact** 
+4. In the **vscode-didact** box, click **Install**.
+
 ## Accessing Didact in the workspace. 
 
 With Didact installed, there are three ways to open a Didact window.
