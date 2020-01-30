@@ -158,3 +158,11 @@ Command used to register a new Didact tutorial so that it appears in the Didact 
 ## vscode.didact.view.refresh
 
 Toolbar command used when the user clicks the `Refresh` button on the toolbar of the Didact Tutorials view.
+
+***
+# Commands Elsewhere
+
+VS Code has a rich set of commands and every extension may have its own commands to mine for Didact links. Some common commands include:
+
+* `java.projectConfiguration.update`: Updates a Mavenized Java project, essentially attempting to get it ready to run (See [vscode-java](https://github.com/redhat-developer/vscode-java))
+* `vscode.openFolder`: See [Commands](https://code.visualstudio.com/api/references/commands#commands) in the VS Code API docs
