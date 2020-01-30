@@ -6,17 +6,11 @@ Didact now has the ability to open Didact files themselves, which enables us to 
 * You supply `extension` links in the format `vscode://redhat.vscode-didact?extension=folder/file.didact.md`
 * You supply `workspace` links in the format `vscode://redhat.vscode-didact?workspace=folder/file.didact.md`
 
-Within a given Didact tutorial Markdown file, you can then mix and match link styles, opening other tutorials or launching commands with Didact link formatting.
+Within a given Didact tutorial file, you can then mix and match link styles, opening other tutorials or launching commands with Didact link formatting.
 
 ## Didact Link formatting for calling Commands
 
-The Didact webview is listening for link events and responds if a link starts with `didact`. 
-
-Examples:
-
-* `didact://?commandId=vscode.didact.scaffoldProject&srcFilePath='example/project.json'`
-* `didact://?commandId='vscode.openFolder'&projectFilePath='simpleGroovyProject/src/simple.groovy'&completion='Opened the simple.groovy file'`
-* `didact//?commandId='camelk.startintegration'&projectFilePath='simpleGroovyProject/src/simple.groovy'`
+We present the Markdown or AsciiDoc text as rendered HTML in a VS Code Webview. And that webview then listens for link events. If it encounters a "didact:" link, it responds accordingly.
 
 All Didact links have the following qualities:
 
@@ -31,3 +25,12 @@ All Didact links have the following qualities:
   * (optional) `text=one$$two$$three` (to provide straight text input to the command, with each argument separated by `$$`) (currently only works out to three arguments, but can likely be expanded further if needed)
   * (optional) `user=one$$two$$three` (to provide user-provided text input to the command, with each argument separated by `$$` -- each string is used as the prompt for the user) (currently only works out to three arguments, but can likely be expanded further if needed)
   * Note: projectFilePath and srcFilePath should be mutually exclusive, but that distinction is not made at present
+
+Some Common Examples
+
+* `didact://?commandId='vscode.openFolder'&projectFilePath='simpleGroovyProject/src/simple.groovy'&completion='Opened the simple.groovy file'`
+  * This triggers the `vscode.openFolder` command with a path in the Explorer pointing to the `simpleGroovyProject/src/simple.groovy` file, then pops up a message explaining what it did. 
+* `didact//?commandId='camelk.startintegration'&projectFilePath='simpleGroovyProject/src/simple.groovy'`
+  * This triggers the `camelk.startintegration` command (only available if the Apache Camel K extension is installed), passing it the file path `simpleGroovyProject/src/simple.groovy`
+* `didact://?commandId=vscode.didact.requirementCheck&text=yo-requirements-status$$yo%20--version$$3&completion=Yeoman%203.0.0+%20is%20available%20on%20this%20system.`
+  * This triggers a requirements check (using the `vscode.didact.requirementCheck` command), which executes `yo --version` at the command line behind the scenes and checks the output for a `3` (the current version is 3.1.1, so we're just looking for a '3' in the return string). If there's a string in the tutorial like `*Status: unknown*{#yo-requirements-status}`, the first part of the Didact link (i.e. `text=yo-requirements-status`) uses the anchor to update the Status text in the Didact window. 
