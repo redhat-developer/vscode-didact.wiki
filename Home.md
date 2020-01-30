@@ -14,6 +14,6 @@ And it came together very quickly once we had some time to put it together!
 
 # Table of Contents
 
-* How do you use Didact?
-* How do you construct Didact links?
+* [How do you use Didact?](https://github.com/redhat-developer/vscode-didact/wiki/How-to-use-Didact)
+* [How do you construct Didact links?](https://github.com/redhat-developer/vscode-didact/wiki/Constructing-Didact-Links)
 
