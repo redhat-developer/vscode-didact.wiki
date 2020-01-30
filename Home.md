@@ -1,4 +1,4 @@
-Welcome to the vscode-didact wiki! Here you'll find a description of how to use didact links and more.
+Welcome to the vscode-didact wiki! Here you'll find a description of how to use Didact, write Didact files, construct Didact links and more.
 
 # What is Didact?
 
@@ -21,7 +21,7 @@ With Didact installed, there are three ways to open a Didact window.
 
 In addition, you now have the `Didact Tutorials` view. 
 
-![Didact Tutorials View](images/didact-view-with-popup.png)
+![Didact Tutorials View](Images/didact-view-with-popup.png)
 
 If you right-click on a tutorial (such as "Didact Demo"), you see a `Start Didact Tutorial` menu, which opens the Didact window or changes the current Didact window to the selected tutorial. These entries are provided by registering new tutorial name/tutorial uri/category combinations with Didact's tutorial registry.
 
@@ -29,4 +29,3 @@ If you right-click on a tutorial (such as "Didact Demo"), you see a `Start Didac
 
 * [How do you use Didact?](https://github.com/redhat-developer/vscode-didact/wiki/How-to-use-Didact)
 * [How do you construct Didact links?](https://github.com/redhat-developer/vscode-didact/wiki/Constructing-Didact-Links)
-
