@@ -5,7 +5,9 @@ Didact offers a way to model a folder and file structure by defining the structu
 These files can be used/accessed in one of two ways:
 
 * By invoking the `vscode.didact.scaffoldProject` command in a Didact link or otherwise (see the commands page for details) and passing it the location of the JSON file to use. 
-* You can also access Didact's scaffolding capabilities by right-clicking on a `*.json` file formatted in the way Didact knows and select **Didact Scaffold Project from File**. [See Project JSON Structure](#project-json-structure) below for details about how to construct the project JSON file.
+* You can also access Didact's scaffolding capabilities by right-clicking on a `*.json` file formatted in the way Didact knows and select **Didact Scaffold Project from File**. This method uses the currently selected folder as the root when constructing any folders and files defined by the JSON.
+
+[See Project JSON Structure](#project-json-structure) below for details about how to construct the project JSON file.
 
 ## Project JSON Structure
 
