@@ -12,6 +12,19 @@ It started as a “What if?” VS Code doesn’t have a great way to walk users 
 
 And it came together very quickly once we had some time to put it together!
 
+## Accessing Didact in the workspace. 
+
+With Didact installed, there are three ways to open a Didact window.
+
+* To access Didact, access the Command Palette (`View->Command Palette`, `Ctrl+Shift+P`, or `F1`) and type **Didact**. Select `Open Didact` and it will open with the default Didact Markdown file specified in the Settings.
+* To open a local Didact file in the workspace directly, Right-click on the Didact Markdown file (`*.didact.md` or `*.didact.adoc`) and select **Start Didact Tutorial from File** from the context menu.
+
+In addition, you now have the `Didact Tutorials` view. 
+
+![Didact Tutorials View](images/didact-view-with-popup.png)
+
+If you right-click on a tutorial (such as "Didact Demo"), you see a `Start Didact Tutorial` menu, which opens the Didact window or changes the current Didact window to the selected tutorial. These entries are provided by registering new tutorial name/tutorial uri/category combinations with Didact's tutorial registry.
+
 # Table of Contents
 
 * [How do you use Didact?](https://github.com/redhat-developer/vscode-didact/wiki/How-to-use-Didact)
