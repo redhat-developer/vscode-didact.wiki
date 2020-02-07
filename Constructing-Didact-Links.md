@@ -34,3 +34,7 @@ Some Common Examples
   * This triggers the `camelk.startintegration` command (only available if the Apache Camel K extension is installed), passing it the file path `simpleGroovyProject/src/simple.groovy`
 * `didact://?commandId=vscode.didact.requirementCheck&text=yo-requirements-status$$yo%20--version$$3&completion=Yeoman%203.0.0+%20is%20available%20on%20this%20system.`
   * This triggers a requirements check (using the `vscode.didact.requirementCheck` command), which executes `yo --version` at the command line behind the scenes and checks the output for a `3` (the current version is 3.1.1, so we're just looking for a '3' in the return string). If there's a string in the tutorial like `*Status: unknown*{#yo-requirements-status}`, the first part of the Didact link (i.e. `text=yo-requirements-status`) uses the anchor to update the Status text in the Didact window. 
+
+More specific example Didact files
+
+* [Terminal Command Examples](https://github.com/redhat-developer/vscode-didact/blob/master/examples/terminal.example.didact.md)
