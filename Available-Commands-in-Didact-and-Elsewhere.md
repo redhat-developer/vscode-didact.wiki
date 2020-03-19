@@ -81,12 +81,33 @@ Sends text to a named terminal, which is then executed in the terminal. If the n
 
 Note: In order to send multiple commands spread out across multiple links in the same terminal window, ensure that the `name` passed is consistent.
 
+## vscode.didact.sendNamedTerminalCtrlC
+
+Send a Ctrl+C key combination to a named terminal to stop a long-running process. Terminal with the given name must be accessible.
+
+* Inputs: name (string) in the format `text=name`
+* Example: `didact://?commandId=vscode.didact.sendNamedTerminalCtrlC&text=file-copy-term&completion=Sent%20Ctrl+C%20to%20terminal%20window.` (Sends Ctrl+C to Terminal window called `file-copy-term`)
+
+## vscode.didact.closeNamedTerminal
+
+Closes and dispooses a named terminal. Terminal with the given name must be accessible.
+
+* Inputs: name (string) in the format `text=name`
+* Example: `didact://?commandId=vscode.didact.closeNamedTerminal&text=file-copy-term&completion=Closed%20terminal%20window.` (Closes the named Terminal window called `file-copy-term`)
+
 ## vscode.didact.requirementCheck
 
 Simple command-line check for system capabilities. Takes three parameters - the id of the HTML element to update with the results, the test command (such as `mvn --version`, and a string to search for in the resulting text, such as Apache Maven if the `mvn` command works successfully).
 
 * Inputs: text anchor name to update, command to execute, and expected text (partial matches are ok)
 * Example: `didact://?commandId=vscode.didact.requirementCheck&text=maven-requirements-status$$mvn%20--version$$Apache%20Maven&completion=Apache%20Maven%20is%20available%20on%20this%20system.` (in this case the command will look to update the `maven-requirements-status` text (formatted like ` *Status: unknown*{#maven-requirements-status}`) with success or failure after executing `mvn --version` and looking for the string `Apache Maven` in the text that comes back)
+
+## vscode.didact.cliCommandSuccessful
+
+Even simpler command-line check for system capabilities. Takes two parameters - the id of the HTML element to update with the results and the test command (such as `mvn --version`. If command executes with no errors (return code 0), it returns true. If not, false.
+
+* Inputs: text anchor name to update, command to execute
+* Example: `didact://?commandId=vscode.didact.cliCommandSuccessful&text=maven-requirements-status$$mvn%20--version&completion=Apache%20Maven%20is%20available%20on%20this%20system.` (in this case the command will look to update the `maven-requirements-status` text (formatted like ` *Status: unknown*{#maven-requirements-status}`) with success or failure after executing `mvn --version` and checking for the return code zero that comes back)
 
 ## vscode.didact.extensionRequirementCheck
 
