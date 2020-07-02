@@ -9,5 +9,6 @@ And then we have some technical links:
 * [Constructing Links](https://github.com/redhat-developer/vscode-didact/wiki/Constructing-Didact-Links)
 * [Available Commands](https://github.com/redhat-developer/vscode-didact/wiki/Available-Commands-in-Didact-and-Elsewhere)
 * [Technical Details](https://github.com/redhat-developer/vscode-didact/wiki/Technical-Details)
+* [Frequently Asked Questions](https://github.com/redhat-developer/vscode-didact/wiki/Frequently-Asked-Questions-(FAQ))
 
 Thanks for stopping by! 
