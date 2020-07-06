@@ -21,3 +21,13 @@ Now... If you want to provide some additional information to the user on the lin
 In this case, the string after the url is the tooltip. The other part is the the `{.didact}` code just changes the pointer to a + instead of a normal pointer to indicate that it's a different kind of link.
 
 Hopefully that helps!
+
+## Q: Is it possible to run a specific task with Didact?
+
+Yes, but the task label must not have spaces. You can use the "runTask" command:
+
+`[Kick off a task](didact://?commandId=workbench.action.tasks.runTask&text=start.task)`
+
+The parameters passed is the "label" of the task.
+
+
