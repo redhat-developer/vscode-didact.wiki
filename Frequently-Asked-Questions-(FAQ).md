@@ -57,3 +57,5 @@ Donec hendrerit nisl sed ipsum hendrerit, eget molestie ante porttitor. Ut sed c
 
 Morbi ultrices at mi a fringilla. Nulla magna risus, pellentesque in adipiscing at, fermentum ut dolor. Donec sollicitudin ut magna non aliquam. Aenean vulputate vitae est quis dapibus. Aenean laoreet diam justo, at consequat nisi pellentesque ut. Ut molestie vulputate urna eu viverra. Praesent id commodo nisl. Aliquam quis consectetur nibh. Aenean ultricies pellentesque elit lacinia gravida. Cras a auctor magna.
 ```
+
+Unfortunately if you use the anchor approach, the links won't work in standard github markdown. 
