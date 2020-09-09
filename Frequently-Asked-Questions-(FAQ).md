@@ -59,3 +59,11 @@ Morbi ultrices at mi a fringilla. Nulla magna risus, pellentesque in adipiscing 
 ```
 
 Unfortunately if you use the anchor approach, the links won't work in standard github markdown. 
+
+## Q: Is it possible to give focus to a particular view using a Didact command?
+
+Yes, there's a built-in command "focus" in VS Code that you can apply to a view id that opens a particular view and gives it focus.
+
+* Open the Apache Camel K Integrations view (link:didact://?commandId=camelk.integrations.focus[Execute^])
+
+Essentially we are pointing to the camelk-integrations view and giving it a focus command. This works for any view in vscode.
