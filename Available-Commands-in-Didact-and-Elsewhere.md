@@ -95,6 +95,24 @@ Closes and dispooses a named terminal. Terminal with the given name must be acce
 * Inputs: name (string) in the format `text=name`
 * Example: `didact://?commandId=vscode.didact.closeNamedTerminal&text=file-copy-term&completion=Closed%20terminal%20window.` (Closes the named Terminal window called `file-copy-term`)
 
+## vscode.didact.openNamedOutputChannel [In Development]
+
+Creates and opens a named output channel. If you don't provide a name then the Didact Activity output channel will be used instead.
+
+**Access to output channels is very limited in VS Code and you can only access output channels which were created by yourself.**
+
+* Inputs: name (string, optional) in the format `text=name`
+* Example: `didact://?commandId=vscode.didact.openNamedOutputChannel&text=newOutputChannel&completion=Opened%20a%20new%20output%20channel.` (Opens a new output channel named `newOutputChannel`)
+
+## vscode.didact.sendTextToNamedOutputChannel [In Development]
+
+Sends a text to the output channel with the given name. If you don't provide a name then the Didact Activity output channel will be used instead.
+
+**Access to output channels is very limited in VS Code and you can only access output channels which were created by yourself.**
+
+* Inputs: message (string), channelName (string, optional) in the format `text=message$$channelName`
+* Example: `didact://?commandId=vscode.didact.sendTextToNamedOutputChannel&text=Hello%20Didact!&completion=Sent%20a%20text%20to%20Didact%20Activity%20channel.` (Sends `Hello Didact!` to the Didact Activity output channel)
+
 ## vscode.didact.requirementCheck
 
 Simple command-line check for system capabilities. Takes three parameters - the id of the HTML element to update with the results, the test command (such as `mvn --version`, and a string to search for in the resulting text, such as Apache Maven if the `mvn` command works successfully).
