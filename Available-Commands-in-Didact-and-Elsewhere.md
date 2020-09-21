@@ -95,7 +95,8 @@ Closes and dispooses a named terminal. Terminal with the given name must be acce
 * Inputs: name (string) in the format `text=name`
 * Example: `didact://?commandId=vscode.didact.closeNamedTerminal&text=file-copy-term&completion=Closed%20terminal%20window.` (Closes the named Terminal window called `file-copy-term`)
 
-## vscode.didact.openNamedOutputChannel [In Development]
+## vscode.didact.openNamedOutputChannel
+[In Development]
 
 Creates and opens a named output channel. If you don't provide a name then the Didact Activity output channel will be used instead.
 
@@ -104,7 +105,8 @@ Creates and opens a named output channel. If you don't provide a name then the D
 * Inputs: name (string, optional) in the format `text=name`
 * Example: `didact://?commandId=vscode.didact.openNamedOutputChannel&text=newOutputChannel&completion=Opened%20a%20new%20output%20channel.` (Opens a new output channel named `newOutputChannel`)
 
-## vscode.didact.sendTextToNamedOutputChannel [In Development]
+## vscode.didact.sendTextToNamedOutputChannel
+[In Development]
 
 Sends a text to the output channel with the given name. If you don't provide a name then the Didact Activity output channel will be used instead.
 
