@@ -200,6 +200,20 @@ Command used to register a new Didact tutorial so that it appears in the Didact 
 
 Toolbar command used when the user clicks the `Refresh` button on the toolbar of the Didact Tutorials view.
 
+## vscode.didact.copyFileTextToClipboardCommand
+
+Command to copy text from a file onto the clipboard. Handy for longer examples or examples with formatting. 
+
+* Input: path to file - can use 'extension', 'workspace', 'http', 'https' like with the `startDidact` command
+* Example: `didact://?commandId=vscode.didact.copyFileTextToClipboardCommand&text=extension=demos/markdown/tutorial/clipboardTextToTerminal.txt`
+
+## vscode.didact.copyToClipboardCommand
+
+Command to copy text directly from the URL to the clipboard. Handy for short strings you can URL encode easily. 
+
+* Input: URL encoded text to copy onto the clipboard
+* Example: `didact://?commandId=vscode.didact.copyToClipboardCommand&text=The%20fox%20jumped%20over%20the%20lazy%20dog.`
+
 ***
 # Commands Elsewhere
 
