@@ -203,7 +203,7 @@ Toolbar command used when the user clicks the `Refresh` button on the toolbar of
 Command to copy text from a file onto the clipboard. Handy for longer examples or examples with formatting. 
 
 * Input: path to file - can use 'extension', 'workspace', 'http', 'https' like with the `startDidact` command
-* Example: `didact://?commandId=vscode.didact.copyFileTextToClipboardCommand&text=extension=demos/markdown/tutorial/clipboardTextToTerminal.txt`
+* Example: `didact://?commandId=vscode.didact.copyFileTextToClipboardCommand&extFilePath=redhat.vscode-didact/examples/clipboardTextToTerminal.txt`
 
 ## vscode.didact.copyToClipboardCommand
 
