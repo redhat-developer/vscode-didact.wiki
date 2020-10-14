@@ -72,5 +72,7 @@ Essentially we are pointing to the camelk-integrations view and giving it a focu
 
 Yes! AsciiDoc offers a different approach to specifying a label and ID for it. Simply specify your label in this format:
 
-```[[kubectl-requirements-status]]
-_Status: unknown_```
+```
+[[kubectl-requirements-status]]
+_Status: unknown_
+```
