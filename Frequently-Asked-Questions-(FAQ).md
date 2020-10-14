@@ -67,3 +67,10 @@ Yes, there's a built-in command "focus" in VS Code that you can apply to a view 
 * Open the Apache Camel K Integrations view (link:didact://?commandId=camelk.integrations.focus[Execute^])
 
 Essentially we are pointing to the camelk-integrations view and giving it a focus command. This works for any view in vscode.
+
+## Q: Is it possible to provide a requirements label when you are using AsciiDoc Didact documents instead of Markdown?
+
+Yes! AsciiDoc offers a different approach to specifying a label and ID for it. Simply specify your label in this format:
+
+```[[kubectl-requirements-status]]
+_Status: unknown_```
