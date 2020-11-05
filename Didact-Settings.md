@@ -6,4 +6,4 @@ To turn on generic Didact completion notifications (off by default), access the 
 
 To have Didact open a window with the default Didact file on startup, access the settings (`File->Preferences->Settings`), type **Didact** and set the `Didact: Open Default Tutorial At Startup` checkbox.
 
-![Didact Settings](./images/settings.jpg)
+![Didact Settings](https://raw.githubusercontent.com/redhat-developer/vscode-didact/master/images/settings.jpg)
