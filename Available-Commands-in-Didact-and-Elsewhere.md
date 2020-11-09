@@ -219,3 +219,13 @@ VS Code has a rich set of commands and every extension may have its own commands
 
 * `java.projectConfiguration.update`: Updates a Mavenized Java project, essentially attempting to get it ready to run (See [vscode-java](https://github.com/redhat-developer/vscode-java))
 * `vscode.openFolder`: See [Commands](https://code.visualstudio.com/api/references/commands#commands) in the VS Code API docs
+* `vscode.open`: See [Commands](https://code.visualstudio.com/api/references/commands#commands) in the VS Code API docs
+
+> New in 0.1.18! Passing JSON to commands that accept it
+
+Some commands allow passing settings via JSON. We now support that in the Didact URL!
+
+* `didact://?commandId=workbench.action.terminal.renameWithArg&json={"name":"aNewName"}`
+* `didact://?commandId=type&vscode.open={"viewColumn":-2}`
+
+> Note that in the `vscode.open` case, you must pass the enum value for the vscode.ViewColumn enum entry itself. -2 corresponds to `Beside` and is a useful command to keep in mind!
