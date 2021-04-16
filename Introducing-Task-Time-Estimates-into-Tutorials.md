@@ -1,5 +1,3 @@
-# Introducing Task Time Estimates into Tutorials (with v0.4.0+)
-
 *Didact* does a great job of providing a basic framework for adding superpowers to your Markdown and AsciiDoc-based files in *VS Code*. But what about when you want to let the user know how long a particular task might take and have that information bubble up in the `Didact Tutorials` view?
 
 ## Adding Estimated Time
